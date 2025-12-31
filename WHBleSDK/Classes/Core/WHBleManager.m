@@ -90,6 +90,7 @@
     }
     
     [self.mutableDevices removeAllObjects];
+    [self.deviceDict removeAllObjects];
     _isScanning = YES;
     
     // 获取 Amu 设备的服务 UUID
